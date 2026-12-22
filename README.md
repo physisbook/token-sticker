@@ -4,12 +4,12 @@
 
 두 가지가 있습니다. 코덱스만 쓰시면 싱글을, Claude·Gemini 도 함께 쓰시면 멀티를 고르세요. 둘은 따로 설치되는 앱이라 한 맥에 같이 두어도 됩니다.
 
-| | 싱글 · Token Sticker 0.2.1 | 멀티 · Token Sticker Multi 0.1.0 |
+| | 싱글 · Token Sticker 0.2.2 | 멀티 · Token Sticker Multi 0.1.1 |
 | --- | --- | --- |
 | 보여 주는 것 | Codex | Claude · Codex · Gemini |
 | 운영체제 | 맥 13 이상 · 윈도우 64비트 | 맥 13 이상 |
-| 받는 곳 | 맥 [v0.2.1-beta.1](https://github.com/physisbook/token-sticker/releases/tag/v0.2.1-beta.1) · 윈도우 [v0.2.0-beta.1](https://github.com/physisbook/token-sticker/releases/tag/v0.2.0-beta.1) | [multi-v0.1.0-beta.1](https://github.com/physisbook/token-sticker/releases/tag/multi-v0.1.0-beta.1) |
-| 맥 파일 | `Token-Sticker-0.2.1-Mac.zip` | `Token-Sticker-Multi-0.1.0-Mac.zip` |
+| 받는 곳 | 맥 [v0.2.2-beta.1](https://github.com/physisbook/token-sticker/releases/tag/v0.2.2-beta.1) · 윈도우 [v0.2.0-beta.1](https://github.com/physisbook/token-sticker/releases/tag/v0.2.0-beta.1) | [multi-v0.1.1-beta.1](https://github.com/physisbook/token-sticker/releases/tag/multi-v0.1.1-beta.1) |
+| 맥 파일 | `Token-Sticker-0.2.2-Mac.zip` | `Token-Sticker-Multi-0.1.1-Mac.zip` |
 | 윈도우 파일 | `Token-Sticker-0.2.0-Windows-x64.exe` | 아직 없음 |
 
 받는 곳 페이지 아래쪽 **Assets**에서 파일을 고르세요. 저절로 붙는 소스 코드 압축 파일에는 설치 앱이 없습니다.
@@ -29,6 +29,12 @@
 - **Gemini**는 이 맥에 Google Antigravity 명령줄(`agy`)이 있으면 3분마다 `agy usage`로 읽습니다. 모델을 부르지 않는 명령이라 사용량이 줄지 않습니다. `agy`가 없으면 agy 의 `/usage`를 보고 **직접 넣기…** 로 적을 수 있습니다.
 
 한 시간 넘게 새 값이 없으면 그 칸이 흐려지고 「○시간 전 자료」로 바뀝니다.
+
+**터미널 아래 한 줄** — 사용량 창을 따로 띄우지 않고 일하는 터미널 아래에 세 구독을 한 줄로 붙여 둘 수도 있습니다. 앱의 **터미널에 붙이기…** 를 한 번 누른 뒤 아무 터미널에서 `token-sticker-multi bar` 를 치면 됩니다. 그 안에서 Claude Code·코덱스·셸을 그대로 쓰고, `tmux`가 있어야 합니다. 자세한 차례는 [설치 안내](INSTALL.md#터미널-아래에-한-줄로)에 있습니다.
+
+```
+Claude 7d █░░░░░░░░░ 11% (6d 7h) │ Codex 5h — 7d ███████░░░ 68% (4d 9h) │ Gemini 5h ░░░░░░░░░░ 3% (2h 23m) 7d ░░░░░░░░░░ 3% (6d 16h)
+```
 
 ## 개인 정보와 제거
 
