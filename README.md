@@ -4,12 +4,12 @@
 
 두 가지가 있습니다. 코덱스만 쓰시면 싱글을, Claude·Gemini 도 함께 쓰시면 멀티를 고르세요. 둘은 따로 설치되는 앱이라 한 맥에 같이 두어도 됩니다.
 
-| | 싱글 · Token Sticker 0.2.0 | 멀티 · Token Sticker Multi 0.1.0 |
+| | 싱글 · Token Sticker 0.2.1 | 멀티 · Token Sticker Multi 0.1.0 |
 | --- | --- | --- |
 | 보여 주는 것 | Codex | Claude · Codex · Gemini |
 | 운영체제 | 맥 13 이상 · 윈도우 64비트 | 맥 13 이상 |
-| 받는 곳 | [v0.2.0-beta.1](https://github.com/physisbook/token-sticker/releases/tag/v0.2.0-beta.1) | [multi-v0.1.0-beta.1](https://github.com/physisbook/token-sticker/releases/tag/multi-v0.1.0-beta.1) |
-| 맥 파일 | `Token-Sticker-0.2.0-Mac.zip` | `Token-Sticker-Multi-0.1.0-Mac.zip` |
+| 받는 곳 | 맥 [v0.2.1-beta.1](https://github.com/physisbook/token-sticker/releases/tag/v0.2.1-beta.1) · 윈도우 [v0.2.0-beta.1](https://github.com/physisbook/token-sticker/releases/tag/v0.2.0-beta.1) | [multi-v0.1.0-beta.1](https://github.com/physisbook/token-sticker/releases/tag/multi-v0.1.0-beta.1) |
+| 맥 파일 | `Token-Sticker-0.2.1-Mac.zip` | `Token-Sticker-Multi-0.1.0-Mac.zip` |
 | 윈도우 파일 | `Token-Sticker-0.2.0-Windows-x64.exe` | 아직 없음 |
 
 받는 곳 페이지 아래쪽 **Assets**에서 파일을 고르세요. 저절로 붙는 소스 코드 압축 파일에는 설치 앱이 없습니다.
